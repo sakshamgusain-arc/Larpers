@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400" height="400">
+
+    <defs>
+        <g id="web" stroke="white" stroke-width="1.2" fill="none">
+
+            <path d="M-20 0H20 M0-20V20
+                     M-14-14L14 14 M-14 14L14-14"/>
+
+            <polygon points="7,0 5,5 0,7 -5,5 -7,0 -5,-5 0,-7 5,-5"/>
+
+            <polygon points="13,0 9,9 0,13 -9,9 -13,0 -9,-9 0,-13 9,-9"/>
+
+            <polygon points="20,0 14,14 0,20 -14,14 -20,0 -14,-14 0,-20 14,-14"/>
+
+        </g>
+    </defs>
+
+    <g opacity="0.07">
+        <use href="#web" transform="translate(35 46) rotate(15) scale(0.8)"/>
+        <use href="#web" transform="translate(145 28) rotate(40) scale(1.1)"/>
+        <use href="#web" transform="translate(275 65) rotate(75) scale(0.7)"/>
+        <use href="#web" transform="translate(365 35) rotate(20)"/>
+        <use href="#web" transform="translate(90 125) rotate(60)"/>
+        <use href="#web" transform="translate(205 145) rotate(35) scale(0.8)"/>
+        <use href="#web" transform="translate(340 170) rotate(12) scale(1.2)"/>
+        <use href="#web" transform="translate(35 240) rotate(45)"/>
+        <use href="#web" transform="translate(165 260) rotate(85) scale(1.1)"/>
+        <use href="#web" transform="translate(290 280) rotate(25) scale(0.8)"/>
+        <use href="#web" transform="translate(80 355) rotate(65) scale(0.9)"/>
+        <use href="#web" transform="translate(230 365) rotate(10)"/>
+        <use href="#web" transform="translate(370 340) rotate(50) scale(0.7)"/>
+    </g>
+
+</svg>
