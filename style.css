@@ -87,7 +87,7 @@ a {
     display: block;
     border-radius: 12px;
     border:1px solid rgba(255, 45, 55, 0.25) ;
-    box-shadow: 1px 2px  rgba(255, 45, 55, 0.25);
+    box-shadow: 3px 3px  rgba(255, 45, 55, 0.25);
 
 }
 .sixers{
@@ -122,6 +122,48 @@ a {
        transform: scale(1.05);
        /* border-radius: 15px; */
 }
+.sixers-img{
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+.sixers-img img{
+     width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+.sixers-img h2{
+    position:absolute;
+        bottom: 20px;
+      left: 20px;
+    z-index: 2;
 
+    transform: translateX(-120%);
+    opacity: 0;
+    transition: all 2s ease;
+}
+.sixers-img:hover h2 {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.about {
+    height: 100px;
+    overflow-y: auto;
+    padding: 10px;
+}
+.about::-webkit-scrollbar {
+    width: 4px;
+}
+
+.about::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.about::-webkit-scrollbar-thumb {
+    background: #8b202a;
+    border-radius: 10px;
+}
 
 
