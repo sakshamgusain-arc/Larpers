@@ -165,5 +165,28 @@ a {
     background: #8b202a;
     border-radius: 10px;
 }
+footer{
+    margin: 20px 40px;
+    padding: 20px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 14px;
+    color: #888888;
+   background: rgba(25, 15, 19, 0.7);
+    backdrop-filter: blur(20px);
 
-
+    border: 1px solid rgba(255, 45, 55, 0.25);
+    border-radius: 20px;
+}
+footer a{
+    color:red;
+}
+#commit:hover{
+    color: #999999;
+    font-family: monospace;
+    transition: color 0.3s ease;
+}
+#commit:hover{
+    color: red;
+    text-decoration: underline;
+}
