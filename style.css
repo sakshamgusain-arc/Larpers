@@ -228,4 +228,9 @@ footer a{
     transform: translateX(5px);
     color: red;
 }
+.link-card i{
+    font-size: 20px;
+    width: 25px;
+    text-align: center;
+}
 
